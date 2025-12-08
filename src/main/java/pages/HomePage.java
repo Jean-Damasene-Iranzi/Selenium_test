@@ -21,5 +21,4 @@ public class HomePage {
         driver.findElement(enrollButton).click();
         return new EnrollPage(driver);
     }
-
 }

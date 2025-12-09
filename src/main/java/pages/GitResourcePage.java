@@ -12,7 +12,7 @@ public class GitResourcePage {
     }
 
     public String getGitResourceText(){
-       return driver.findElement(gitTextAlert).getText();
+        return driver.findElement(gitTextAlert).getText();
     }
 
 }

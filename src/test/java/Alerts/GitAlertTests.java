@@ -13,7 +13,7 @@ public class GitAlertTests extends BaseTests {
        GitResourcePage gitResourcePage = homePage.clickGitResource();
        String text = gitResourcePage.getGitResourceText();
         assertEquals(text, "Git Tutorial", "Git resource not found");
-//      var gitResourcePage = homePage.clickGitResource();
-//      assertEquals(gitResourcePage.getGitResourceText(),"Git Tutorial","Git resource not found");
+      var gitResourcePages = homePage.clickGitResource();
+      assertEquals(gitResourcePages.getGitResourceText(),"Git Tutorial","Git resource not found");
     }
 }

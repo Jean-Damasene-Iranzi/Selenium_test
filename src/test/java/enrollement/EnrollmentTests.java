@@ -8,6 +8,6 @@ public class EnrollmentTests extends BaseTests {
 
     @Test
     public void testSuccessfulEnrollment(){
-       EnrollPage enrollPage = homePage.clickEnrollButton();
+        EnrollPage enrollPage = homePage.clickEnrollButton();
     }
 }
